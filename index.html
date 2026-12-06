@@ -68,66 +68,72 @@
 </head>
 <body>
 
+<a class="skip-link" href="#main-content">Skip to content</a>
 <header class="site-header">
   <div class="container">
     <nav class="nav">
-      <a href="https://igzzk.com/" class="logo"><span class="logo-mark">IG</span><span>IGZZK<span style="color:var(--text-faint);font-weight:500;">·Knowledge</span></span></a>
+      <a href="/" class="logo"><span class="logo-mark">IG</span><span>IGZZK<span style="color:var(--text-faint);font-weight:500;">·Knowledge</span></span></a>
       <ul class="nav-links" id="navLinks">
-        <li><a href="https://igzzk.com/#categories">Knowledge Base</a></li>
-        <li><a href="https://igzzk.com/instagram-help-center.html">Help Center</a></li>
-        <li><a href="https://igzzk.com/#articles">Latest Articles</a></li>
-        <li><a href="https://igzzk.com/about.html">About</a></li>
-        <li><a href="https://igzzk.com/#subscribe" class="btn btn--primary">Free Updates</a></li>
+        <li><a href="#categories">Knowledge Base</a></li>
+        <li><a href="/instagram-help-center.html">Help Center</a></li>
+        <li><a href="#articles">Popular guides</a></li>
+        <li><a href="/about.html">About</a></li>
+        <li><a href="#subscribe" class="btn btn--primary">Get updates</a></li>
       </ul>
-      <button class="nav-toggle" id="navToggle" aria-label="Toggle menu"><span></span><span></span><span></span></button>
+      <button class="nav-toggle" id="navToggle" type="button" aria-label="Toggle menu" aria-controls="navLinks" aria-expanded="false"><span></span><span></span><span></span></button>
     </nav>
   </div>
 </header>
 
+<main id="main-content">
 <section class="hero">
-  <div class="container">
-    <div class="hero-badge"><span class="dot"></span>2026 Instagram updates now live</div>
-    <h1>Instagram help,<br><em>without the official jargon</em></h1>
-    <p>Instagram's own help center is written like legal text. Every guide here takes one official rule, feature, or update and explains it the way a human would — what it means, and what to actually do.</p>
-    <div class="hero-actions">
-      <a href="https://igzzk.com/#categories" class="btn btn--primary btn--lg">Find your answer</a>
-      <a href="https://igzzk.com/instagram-help-center.html" class="btn btn--ghost btn--lg">Browse the Help Center map</a>
+  <div class="container hero-layout">
+    <div class="hero-copy">
+      <h1>Instagram help <em>in plain English.</em></h1>
+      <p>Practical guides to posting, the algorithm, and account recovery, grounded in Instagram’s official documentation.</p>
+      <div class="hero-actions">
+        <a href="#categories" class="btn btn--primary btn--lg">Explore the guides <span class="icon-arrow icon-arrow--down" aria-hidden="true"></span></a>
+        <a href="/instagram-help-center.html" class="hero-secondary">Find account help <span class="icon-arrow" aria-hidden="true"></span></a>
+      </div>
     </div>
-    <div class="hero-stats">
-      <div class="stat"><div class="stat-num">4<span> core</span></div><div class="stat-label">knowledge sections</div></div>
-      <div class="stat"><div class="stat-num">100<span>%</span></div><div class="stat-label">based on official docs</div></div>
-      <div class="stat"><div class="stat-num">0<span> jargon</span></div><div class="stat-label">absolute beginner friendly</div></div>
-    </div>
+    <a class="hero-feature" href="/article-reels.html">
+      <img src="assets/reels-editorial.webp" alt="" width="800" height="1000" fetchpriority="high">
+      <div class="hero-feature-caption">
+        <div>
+          <span class="hero-feature-label">Featured guide</span>
+          <strong>Instagram Reels<br>length &amp; size</strong>
+        </div>
+        <span class="hero-feature-arrow" aria-hidden="true"><span class="icon-arrow"></span></span>
+      </div>
+    </a>
   </div>
 </section>
 
 <section class="section section--soft" id="categories">
   <div class="container">
-    <div class="section-head section-head--center reveal">
-      <span class="eyebrow">Start here</span>
-      <h2 class="section-title">What are you trying to do?</h2>
-      <p class="section-desc">Four sections. Each one covers a different part of Instagram. Pick the one that matches what you're trying to figure out.</p>
+    <div class="section-head">
+      <h2 class="section-title">Explore by topic</h2>
     </div>
-    <div class="grid-cats">
-      <a href="https://igzzk.com/algorithm-decoded.html" class="cat-card reveal">
+    <div class="grid-cats home-topics">
+      <a href="/algorithm-decoded.html" class="cat-card">
         <h3>Algorithm Decoded</h3>
         <p>If you want to understand why some posts get seen and others don't — Feed, Reels, Stories, and Explore ranking signals, explained without the marketing speak.</p>
-        <span class="cat-link">Explore section <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+        <span class="cat-link" aria-hidden="true"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
       </a>
-      <a href="https://igzzk.com/how-to-post.html" class="cat-card reveal">
+      <a href="/how-to-post.html" class="cat-card">
         <h3>How to Post</h3>
         <p>If you're trying to publish something — Feed posts, Reels, Stories, Instants. Image sizes, hashtag rules, and the specs that changed in 2026.</p>
-        <span class="cat-link">Explore section <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+        <span class="cat-link" aria-hidden="true"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
       </a>
-      <a href="https://igzzk.com/business-tools.html" class="cat-card reveal">
+      <a href="/business-tools.html" class="cat-card">
         <h3>Business Tools</h3>
         <p>If you're running an account for a business or brand — Insights, Promote, Shopping, Meta Business Suite, and what the numbers actually mean.</p>
-        <span class="cat-link">Explore section <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+        <span class="cat-link" aria-hidden="true"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
       </a>
-      <a href="https://igzzk.com/pitfalls.html" class="cat-card reveal">
+      <a href="/pitfalls.html" class="cat-card">
         <h3>Pitfalls to Avoid</h3>
         <p>If something already went wrong — account disabled, restricted, locked out, or a verification screen you can't get past. Every problem, with the exact fix.</p>
-        <span class="cat-link">Explore section <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+        <span class="cat-link" aria-hidden="true"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
       </a>
     </div>
   </div>
@@ -135,56 +141,54 @@
 
 <section class="section" id="articles">
   <div class="container">
-    <div class="section-head section-head--center reveal">
-      <span class="eyebrow">Latest Articles</span>
-      <h2 class="section-title">Start with these six</h2>
-      <p class="section-desc">New to Instagram, or locked out of your account? These six guides cover the most common problems and the most-asked questions.</p>
+    <div class="section-head">
+      <h2 class="section-title">Popular guides</h2>
     </div>
-    <div class="grid-posts">
-      <article class="post-card reveal">
+    <div class="grid-posts home-guides">
+      <article class="post-card">
         <div class="post-body">
           <span class="post-tag">Reels</span>
-          <h3><a href="https://igzzk.com/article-reels.html">How long can Instagram Reels be? Official limits & sizes</a></h3>
+          <h3><a href="/article-reels.html">How long can Instagram Reels be? Official limits & sizes</a></h3>
           <p>The exact length limits, file sizes, and resolution specs for Reels — plus the 3-minute rule for reaching new audiences.</p>
-          <div class="post-meta"><span>8 min read</span><span class="sep"></span><span>Beginner</span></div>
+          <div class="post-meta"><span>4 min read</span><span class="sep"></span><span>Beginner</span></div>
         </div>
       </article>
-      <article class="post-card reveal">
+      <article class="post-card">
         <div class="post-body">
           <span class="post-tag">New Features</span>
-          <h3><a href="https://igzzk.com/instagram-instants.html">Instagram Instants: how the disappearing photos feature works</a></h3>
+          <h3><a href="/instagram-instants.html">Instagram Instants: how the disappearing photos feature works</a></h3>
           <p>Share unedited photos that disappear after one view. Here's how it works, where to find it, and who can see your posts.</p>
           <div class="post-meta"><span>6 min read</span><span class="sep"></span><span>Updated</span></div>
         </div>
       </article>
-      <article class="post-card reveal">
+      <article class="post-card">
         <div class="post-body">
           <span class="post-tag">Timing</span>
-          <h3><a href="https://igzzk.com/best-day-to-post-on-instagram.html">Best day to post on Instagram</a></h3>
+          <h3><a href="/best-day-to-post-on-instagram.html">Best day to post on Instagram</a></h3>
           <p>What Instagram officially says, what third-party data shows, and how to find your own best day using Instagram Insights.</p>
           <div class="post-meta"><span>8 min read</span><span class="sep"></span><span>Beginner</span></div>
         </div>
       </article>
-      <article class="post-card reveal">
+      <article class="post-card">
         <div class="post-body">
           <span class="post-tag">Recovery</span>
-          <h3><a href="https://igzzk.com/instagram-appeal.html">Instagram appeal: how to appeal a disabled or restricted account</a></h3>
+          <h3><a href="/instagram-appeal.html">Instagram appeal: how to appeal a disabled or restricted account</a></h3>
           <p>Your account was disabled or restricted. Here's the exact appeal path — what to submit, how long it takes, and what to do if the appeal fails.</p>
           <div class="post-meta"><span>7 min read</span><span class="sep"></span><span>Urgent</span></div>
         </div>
       </article>
-      <article class="post-card reveal">
+      <article class="post-card">
         <div class="post-body">
           <span class="post-tag">Recovery</span>
-          <h3><a href="https://igzzk.com/instagram-account-recovery.html">Instagram account recovery: how to get your account back</a></h3>
+          <h3><a href="/instagram-account-recovery.html">Instagram account recovery: how to get your account back</a></h3>
           <p>Lost access? Here's the official recovery path — password reset, hacked account flow, or identity verification — depending on what you still have access to.</p>
           <div class="post-meta"><span>9 min read</span><span class="sep"></span><span>Urgent</span></div>
         </div>
       </article>
-      <article class="post-card reveal">
+      <article class="post-card">
         <div class="post-body">
           <span class="post-tag">Reference</span>
-          <h3><a href="https://igzzk.com/instagram-help-center.html">Instagram Help Center, mapped in plain English</a></h3>
+          <h3><a href="/instagram-help-center.html">Instagram Help Center, mapped in plain English</a></h3>
           <p>A plain-English map of every Instagram Help Center section, with links to the official pages and human explanations.</p>
           <div class="post-meta"><span>7 min read</span><span class="sep"></span><span>Reference</span></div>
         </div>
@@ -196,9 +200,9 @@
 <section class="section section--soft" id="about">
   <div class="container">
     <div class="about-wrap">
-      <div class="reveal">
+      <div>
         <span class="eyebrow">About IGZZK</span>
-        <h2 class="section-title">We don't republish tutorials.<br>We translate official docs.</h2>
+        <h2 class="section-title">How we write our guides</h2>
         <p class="section-desc">Instagram's Help Center is thorough — but it reads like legal text. We break every rule down, translate it, and add context so you know exactly what to do next.</p>
         <div class="about-list">
           <div class="about-item"><span class="about-check">✓</span><div><h4>Official sources only</h4><p>Help Center, Business Tools docs, API references, product announcements. No rumours, no made-up "insider tricks".</p></div></div>
@@ -206,9 +210,9 @@
           <div class="about-item"><span class="about-check">✓</span><div><h4>Keep up with official changes</h4><p>Instagram tweaks its rules multiple times a year. We follow every update so you're never using outdated advice.</p></div></div>
         </div>
       </div>
-      <div class="reveal">
+      <div>
         <div class="translate-card">
-          <div class="translate-head"><i></i><i></i><i></i><span>IGZZK Translator · Sample</span></div>
+          <div class="translate-head"><span>How we explain Instagram’s rules</span></div>
           <div class="translate-body">
             <div class="translate-row">
               <div class="translate-label">Official wording</div>
@@ -235,11 +239,11 @@
 
 <section class="section section--tight" id="subscribe">
   <div class="container">
-    <div class="newsletter reveal">
+    <div class="newsletter">
       <h2>Instagram changed something?<br>We'll tell you first.</h2>
       <p>Every time the platform tweaks its rules or launches a new feature, we send you a plain-English breakdown. No spam, unsubscribe anytime.</p>
       <form class="news-form" action="https://formspree.io/f/mqpapnze" method="POST">
-        <input type="email" name="email" placeholder="Enter your email address" required>
+        <input type="email" name="email" aria-label="Email address" autocomplete="email" placeholder="Enter your email address" required>
         <input type="text" name="_gotcha" style="display:none" tabindex="-1" autocomplete="off">
         <button type="submit" class="btn btn--primary">Subscribe free</button>
       </form>
@@ -248,38 +252,40 @@
   </div>
 </section>
 
+</main>
+
 <footer class="site-footer">
   <div class="container">
     <div class="footer-grid">
       <div class="footer-brand">
-        <a href="https://igzzk.com/" class="logo"><span class="logo-mark">IG</span><span>IGZZK·Knowledge</span></a>
+        <a href="/" class="logo"><span class="logo-mark">IG</span><span>IGZZK·Knowledge</span></a>
         <p>Instagram official docs, translated into plain English. From zero to confident.</p>
       </div>
       <div class="footer-col">
         <h5>Knowledge Base</h5>
         <ul>
-          <li><a href="https://igzzk.com/algorithm-decoded.html">Algorithm Decoded</a></li>
-          <li><a href="https://igzzk.com/how-to-post.html">How to Post</a></li>
-          <li><a href="https://igzzk.com/business-tools.html">Business Tools</a></li>
-          <li><a href="https://igzzk.com/pitfalls.html">Pitfalls to Avoid</a></li>
+          <li><a href="/algorithm-decoded.html">Algorithm Decoded</a></li>
+          <li><a href="/how-to-post.html">How to Post</a></li>
+          <li><a href="/business-tools.html">Business Tools</a></li>
+          <li><a href="/pitfalls.html">Pitfalls to Avoid</a></li>
         </ul>
       </div>
       <div class="footer-col">
         <h5>Popular</h5>
         <ul>
-          <li><a href="https://igzzk.com/article-reels.html">Reels limits & sizes</a></li>
-          <li><a href="https://igzzk.com/instagram-account-recovery.html">Account recovery</a></li>
-          <li><a href="https://igzzk.com/instagram-appeal.html">Appeal a disabled account</a></li>
-          <li><a href="https://igzzk.com/instagram-instants.html">Instagram Instants</a></li>
+          <li><a href="/article-reels.html">Reels limits & sizes</a></li>
+          <li><a href="/instagram-account-recovery.html">Account recovery</a></li>
+          <li><a href="/instagram-appeal.html">Appeal a disabled account</a></li>
+          <li><a href="/instagram-instants.html">Instagram Instants</a></li>
         </ul>
       </div>
       <div class="footer-col">
         <h5>About</h5>
         <ul>
-          <li><a href="https://igzzk.com/about.html">About us</a></li>
-          <li><a href="https://igzzk.com/editorial.html">Editorial policy</a></li>
-          <li><a href="https://igzzk.com/contact.html">Contact</a></li>
-          <li><a href="https://igzzk.com/privacy.html">Privacy policy</a></li>
+          <li><a href="/about.html">About us</a></li>
+          <li><a href="/editorial.html">Editorial policy</a></li>
+          <li><a href="/contact.html">Contact</a></li>
+          <li><a href="/privacy.html">Privacy policy</a></li>
         </ul>
       </div>
     </div>
@@ -291,8 +297,22 @@
 </footer>
 
 <script>
-(function(){var t=document.getElementById('navToggle'),l=document.getElementById('navLinks');if(!t||!l)return;t.addEventListener('click',function(){l.classList.toggle('open');});l.querySelectorAll('a').forEach(function(a){a.addEventListener('click',function(){l.classList.remove('open');});});})();
-(function(){var items=document.querySelectorAll('.reveal');if(!items.length)return;if(!('IntersectionObserver' in window)){items.forEach(function(el){el.classList.add('is-visible');});return;}var io=new IntersectionObserver(function(entries){entries.forEach(function(e){if(e.isIntersecting){e.target.classList.add('is-visible');io.unobserve(e.target);}});},{threshold:0.12,rootMargin:'0px 0px -60px 0px'});items.forEach(function(el,i){el.style.transitionDelay=(i%4)*70+'ms';io.observe(el);});})();
+const navToggle = document.getElementById('navToggle');
+const navLinks = document.getElementById('navLinks');
+
+function setMenuOpen(open) {
+  navLinks.classList.toggle('open', open);
+  navToggle.setAttribute('aria-expanded', String(open));
+}
+
+navToggle.addEventListener('click', () => setMenuOpen(!navLinks.classList.contains('open')));
+navLinks.querySelectorAll('a').forEach(link => link.addEventListener('click', () => setMenuOpen(false)));
+document.querySelector('.nav').addEventListener('keydown', event => {
+  if (event.key === 'Escape' && navLinks.classList.contains('open')) {
+    setMenuOpen(false);
+    navToggle.focus();
+  }
+});
 </script>
 </body>
 </html>
